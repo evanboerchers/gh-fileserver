@@ -1,0 +1,22 @@
+{
+  "name": "gh-fileserver",
+  "version": "0.0.1",
+  "description": "A public static file server using github pages",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "gh-pages --help"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evanboerchers/gh-fileserver.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/evanboerchers/gh-fileserver/issues"
+  },
+  "homepage": "https://github.com/evanboerchers/gh-fileserver#readme",
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
